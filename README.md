@@ -2,6 +2,8 @@
 
 # C2A Bench
 
+**[Paper (PDF)](paper/c2a-bench.pdf)** · **[Website](https://c2abench.com/)**
+
 C2A (Context to Agent) tests how well an AI model builds a customer support agent from a company's internal docs, and
 keeps it right as the docs change. A **builder** model reads the docs and writes an agent; the **grader** sends the
 agent graded support tickets, a simulated customer answers its questions, and each ticket passes or fails on what the
@@ -173,6 +175,17 @@ at a time). Commit and push these files: the Pages workflow rebuilds and deploys
 published; the command refuses otherwise.
 
 - [Viewer, publishing tools, and deployment setup](viewer/README.md)
+
+## Citation
+
+```bibtex
+@misc{devanathan2026c2abench,
+  title  = {Context2Agent Bench: Can an {AI} Agent Learn and Adapt to Changing Business Context?},
+  author = {Devanathan, Rishikesh and Warsi, Muhammad Owais and E, Abhishek and Sachdeva, Aashraya},
+  year   = {2026},
+  url    = {https://github.com/c2a-bench/c2a-bench}
+}
+```
 
 ## License
 
