@@ -1,8 +1,15 @@
+# C2A Bench: Can an AI Agent Learn and Adapt to Changing Business Context?
+
+[![python](https://img.shields.io/badge/Python-3.11%2B-blue.svg?style=flat&logo=python&logoColor=white)](https://www.python.org)
+[![arXiv](https://img.shields.io/badge/cs.AI-arXiv%3A2611.40555-B31B1B.svg?logo=arxiv&logoColor=red)](https://arxiv.org/abs/2611.40555)
+[![Leaderboard](https://img.shields.io/badge/🏆_Live_Leaderboard-c2abench.com-brightgreen?style=flat)](https://c2abench.com)
+[![Benchmark data](https://img.shields.io/badge/🤗_Benchmark-observeai%2Fc2a--bench-yellow)](https://huggingface.co/datasets/observeai/c2a-bench)
+[![Run results](https://img.shields.io/badge/🤗_Run_results-observeai%2Fc2a--bench--runs-yellow)](https://huggingface.co/datasets/observeai/c2a-bench-runs)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+<div align="center">
 <img width="6400" height="3600" alt="Option C · Ticket field" src="https://github.com/user-attachments/assets/f07fd8d2-0d03-4332-8f08-53ba3a4c9a5c" />
-
-# C2A Bench
-
-**[Paper (PDF)](paper/c2a-bench.pdf)** · **[Website](https://c2abench.com/)**
+</div>
 
 C2A (Context to Agent) tests how well an AI model builds a customer support agent from a company's internal docs, and
 keeps it right as the docs change. A **builder** model reads the docs and writes an agent; the **grader** sends the
@@ -179,11 +186,14 @@ published; the command refuses otherwise.
 ## Citation
 
 ```bibtex
-@misc{devanathan2026c2abench,
-  title  = {Context2Agent Bench: Can an {AI} Agent Learn and Adapt to Changing Business Context?},
-  author = {Devanathan, Rishikesh and Warsi, Muhammad Owais and E, Abhishek and Sachdeva, Aashraya},
-  year   = {2026},
-  url    = {https://github.com/c2a-bench/c2a-bench}
+@article{devanathan2026c2abench,
+  title         = {Context2Agent Bench: Can an {AI} Agent Learn and Adapt to Changing Business Context?},
+  author        = {Devanathan, Rishikesh and Warsi, Muhammad Owais and E, Abhishek and Sachdeva, Aashraya},
+  year          = {2026},
+  eprint        = {2611.40555},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2611.40555}
 }
 ```
 

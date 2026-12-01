@@ -95,10 +95,19 @@ await write("index.html", page({
     "@context": "https://schema.org",
     "@graph": [
       { "@type": "WebSite", "@id": `${site}#website`, url: site, name: "C2A Bench", alternateName: ["C2A", "Context2Agent Benchmark"], description: siteDescription, publisher: { "@id": `${site}#org` } },
-      { ...publisher, "@id": `${site}#org`, sameAs: ["https://github.com/c2a-bench/c2a-bench", "https://huggingface.co/datasets/observeai/c2a-bench"] },
+      { ...publisher, "@id": `${site}#org`, sameAs: ["https://arxiv.org/abs/2611.40555", "https://github.com/c2a-bench/c2a-bench", "https://huggingface.co/datasets/observeai/c2a-bench"] },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://arxiv.org/abs/2611.40555",
+        name: "Context2Agent Bench: Can an AI Agent Learn and Adapt to Changing Business Context?",
+        url: "https://arxiv.org/abs/2611.40555",
+        identifier: "arXiv:2611.40555",
+        isPartOf: { "@id": `${site}#website` },
+      },
     ],
   }),
   text: `<h1>C2A: the Context2Agent Benchmark</h1>
+<p><a href="https://arxiv.org/abs/2611.40555">Paper on arXiv (2611.40555)</a></p>
 <p>${esc(siteDescription)} Policies and procedures keep changing, and a support agent has to keep up. A coding agent (the builder) builds a customer support agent from a company's docs, then updates it as the docs change, and the agent is graded ticket by ticket against a simulated customer.</p>
 ${POSTS.map((p) => `<p><a href="${urlOf(p.slug)}">Read the blog post: ${esc(p.title)}</a></p>`).join("\n")}
 <h2>Environments</h2>
@@ -171,6 +180,7 @@ ${POSTS.map((p) => `- [${p.title}](${urlOf(p.slug)}): ${p.description}\n- [The s
 
 ## Code and data
 
+- [Paper: arXiv:2611.40555](https://arxiv.org/abs/2611.40555)
 - [GitHub: c2a-bench](https://github.com/c2a-bench/c2a-bench)
 - [Benchmark dataset on Hugging Face](https://huggingface.co/datasets/observeai/c2a-bench)
 - [Run results on Hugging Face](https://huggingface.co/datasets/observeai/c2a-bench-runs)

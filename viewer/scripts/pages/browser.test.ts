@@ -32,6 +32,8 @@ for (const base of ["/", "/Context2Agent-Benchmark/"]) {
       });
       await page.goto(server.pagesUrl);
       await expect(page.locator(".lp-nav")).toBeVisible();
+      await expect(page.getByRole("link", { name: "Paper on arXiv" })).toHaveAttribute("href", "https://arxiv.org/abs/2611.40555");
+      await expect(page.locator("#top .lp-repos").getByRole("link", { name: "Paper" })).toHaveAttribute("href", "https://arxiv.org/abs/2611.40555");
       await expect(page.getByRole("link", { name: "Read the blog", exact: true }).first()).toHaveJSProperty("href", `${server.pagesUrl}blog/introducing-c2a`);
       for (const image of await page.locator("img").all()) {
         await expect(image).toHaveJSProperty("complete", true);
@@ -42,6 +44,7 @@ for (const base of ["/", "/Context2Agent-Benchmark/"]) {
       const home = await raw("");
       assert.match(home.text, /<link rel="canonical" href="[^"]*"/);
       assert.match(home.text, /<h1>C2A: the Context2Agent Benchmark<\/h1>/);
+      assert.match(home.text, /arxiv\.org\/abs\/2611\.40555/);
       assert.match(home.text, /"@type":"WebSite"/);
       const post = await raw("blog/introducing-c2a/");
       assert.equal(post.status, 200);
