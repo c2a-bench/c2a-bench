@@ -16,7 +16,7 @@ customer-facing AI Agents.
 
 Today it covers [668 test cases](#tip "Redwood Inference 290 + Skyway Air 311 + knowledge packs 67 = 668. Of the 67 knowledge-pack tickets, 28 come from Redwood's first stage and 39 were written for the packs.") across three environments, seven builder
 models, and six agent architectures. All runs, tickets, and transcripts are public at
-[the results viewer](/). A test case is a customer support ticket. 
+[the results viewer](/); the write-up is on [arXiv](https://arxiv.org/abs/2611.40555). A test case is a customer support ticket. 
 
 ## Inside the benchmark
 
