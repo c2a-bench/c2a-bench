@@ -33,7 +33,7 @@ for (const base of ["/", "/Context2Agent-Benchmark/"]) {
       await page.goto(server.pagesUrl);
       await expect(page.locator(".lp-nav")).toBeVisible();
       await expect(page.getByRole("link", { name: "Paper on arXiv" })).toHaveAttribute("href", "https://arxiv.org/abs/2611.40555");
-      await expect(page.locator("#top .lp-repos").getByRole("link", { name: "arXiv" })).toHaveAttribute("href", "https://arxiv.org/abs/2611.40555");
+      await expect(page.locator("#top .lp-repos").getByRole("link", { name: "Paper" })).toHaveAttribute("href", "https://arxiv.org/abs/2611.40555");
       await expect(page.getByRole("link", { name: "Read the blog", exact: true }).first()).toHaveJSProperty("href", `${server.pagesUrl}blog/introducing-c2a`);
       for (const image of await page.locator("img").all()) {
         await expect(image).toHaveJSProperty("complete", true);
